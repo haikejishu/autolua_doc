@@ -12,6 +12,7 @@
 | [文档][docs] | 应用使用手册，功能说明、常见问题 |
 | [编辑器][editor] | 在线 Lua 编辑器，语法高亮、代码补全、实时预览 |
 | [快速入门][quick] | 精简版技术分享，自动化 + Android 应用开发，5 分钟上手 |
+| [演示界面][demo] | 在线演示，实时查看界面与实际运行效果 |
 
 ## 功能特性
 
@@ -63,3 +64,4 @@
 [docs]: https://www.autolua.top/docs/autolua_help
 [editor]: https://www.autolua.top/webeditor
 [quick]: quickstart.md
+[demo]: https://www.autolua.top/demo

@@ -11,6 +11,7 @@ A lightweight Android development tool based on LuaJava. Call Java and Android A
 | [Homepage][homepage] | Product intro, feature demo, APK download |
 | [Documentation][docs] | User manual, feature guide, FAQ |
 | [Editor][editor] | Online Lua editor with syntax highlighting, code completion, and live preview |
+| [Demo][demo] | Live online demo of the interface and runtime |
 
 ## Features
 
@@ -61,3 +62,4 @@ The app automatically checks for version updates on startup and prompts you to d
 [homepage]: https://www.autolua.top/?lang=en
 [docs]: https://www.autolua.top/docs/autolua_help_en
 [editor]: https://www.autolua.top/webeditor?lang=en
+[demo]: https://www.autolua.top/en/demo?lang=en
